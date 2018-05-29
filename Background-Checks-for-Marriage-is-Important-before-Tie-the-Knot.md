@@ -1,0 +1,13 @@
+Now, you have become ready to tie the knot and searching for a lucky person to marry. You have to perform the next and the most important job is to perform [Background Checks for Marriage](http://gp-pi.com/u-s-investigation-crisis-intervention-legal-services/background-checks/). This step helps you in finding a person if he or she is married or married in the past. Most of the marriage-relate records compile such records from various local and state government agencies to make sure about reliability and accuracy in the obtained information. A few would-be bride or groom opts to use multiple sources to boost their already existing coverage and thereby, increase the likelihood associated with finding what exactly they want.
+
+**Places and Methods to Perform Background Checks**
+
+There are large numbers of places available for individuals to perform background checks for marriages and search valuable records related to marriage. If a person knows that wedding is likely to taken place, he or she can start with the enquiry and search work from the respective point. For this, one can opt to have a look on records contained by courts and churches in the local county or area depending on the place, where a person thinks about the marriage to take place.
+
+However, if do not have any information and want the name to research, you should definitely approach [International Screening Solutions - Background Checks](http://gp-pi.com/international-services/background-checks/), as those professionals are solely dedicated to fulfill the respective objective. Moreover, in some cases, these experts perform marriage background checks with the help of internet referred commonly as reverse lookup directory or database of public records.
+
+**Public Records Databases available Online**
+
+Along with this, you can opt to search public records databases over the internet, as there you will get millions of records accumulated from multiple sources. This helps you to do the search work easily and identify the exact type of records you want. These work more or less similar to search engines excluding that in this case, you have to look for specific records on a particular individual or name.
+
+These records and databases consist of divorce and marriage records, court records, birth records, phone records and similar other record types. You have to search and find these records within less possible time by simply using the facility of providers’ search. Searching for records related to marriage history involves only a few minutes, where you have to enter the name that you want to search and let the system to do the search work on its database to find a perfect match.
